@@ -16,6 +16,7 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN5.jpg "The gimbal installation on the DJI Phantom")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN6.jpg "The gimbal installation on the DJI Phantom")
 **The compilation setup for the BruGi firmware, don't forget to select the COM port and the good board**
+**I strongly recommend to do an EEPROM CLEAR before uploading the firmware**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset4.jpg "The Arduino setup for the Gimbal controller")
 
 **PID setup used for the Gimbal**
