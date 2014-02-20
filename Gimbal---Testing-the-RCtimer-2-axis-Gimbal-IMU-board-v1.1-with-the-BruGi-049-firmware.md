@@ -28,6 +28,8 @@ Material
 **The compilation setup for the BruGi firmware, don't forget to select the COM port and the good board**
 
 **I strongly recommend to do an EEPROM CLEAR before uploading the firmware**
+* BruGi release 049 Open Source firmware (https://github.com/jlnaudin/x-VTOLdrone/tree/master/Gimbal/_BruGi)
+
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset4.jpg "The Arduino setup for the Gimbal controller")
 
 **PID setup used for the Gimbal**
