@@ -13,6 +13,7 @@ Material
 **To control the pitch with the DJI Phantom transmitter, an additional 4.7 KOhms potentiometer has been added on the original transmitter**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN7.jpg "The pitch control installation on the DJI Phantom transmitter")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN8.jpg "The pitch control installation on the DJI Phantom transmitter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN10.jpg "The pitch control installation on the DJI Phantom transmitter")
 
 **Then the DJI NAZAM assistant has been used to setup the gimball command for the pitch**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/Phantom_JLN1.jpg "The pitch control installation on the DJI Phantom transmitter")
