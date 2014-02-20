@@ -2,7 +2,7 @@
 
 Material
 * RCtimer 2 axis Gimbal IMU board v1.1 (http://www.rctimer.com/product_884.html)
-* 2 axis Gimbal mechanics from HobbyGaga
+* 2 axis Gimbal mechanics from HobbyGaga (https://github.com/jlnaudin/x-VTOLdrone/tree/master/Gimbal/_BruGi)
 * BruGi release 049 (Open Source firwmare from Christian Winkler and Alois Hahn)
 
 **The main controller and Power board **
