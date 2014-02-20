@@ -37,5 +37,7 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset1.jpg "The PID setup of the Gimbal")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset2.jpg "The PID setup of the Gimbal")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset3.jpg "The PID setup of the Gimbal")
+
+* The parameters file used: https://github.com/jlnaudin/x-VTOLdrone/blob/master/Gimbal/params/blg-gimbal_Phantom_GoPro3.txt
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
