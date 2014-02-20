@@ -1,7 +1,7 @@
 **Test of the 2 axis Gimbal IMU board v1.1 from RCtimer with the BruGi 049 firmware**
 
 Material
-* RCtimer 2 axis Gimbal IMU board v1.1
+* RCtimer 2 axis Gimbal IMU board v1.1 (http://www.rctimer.com/product_884.html)
 * 2 axis Gimbal mechanics from HobbyGaga
 * BruGi release 049 (Open Source firwmare from Christian Winkler and Alois Hahn)
 
