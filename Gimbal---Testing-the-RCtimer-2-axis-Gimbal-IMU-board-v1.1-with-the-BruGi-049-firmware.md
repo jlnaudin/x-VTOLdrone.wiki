@@ -5,17 +5,19 @@ Material
 * 2 axis Gimbal mechanics from HobbyGaga 
 * BruGi release 049 Open Source firmware (https://github.com/jlnaudin/x-VTOLdrone/tree/master/Gimbal/_BruGi)
 
-**The main controller and Power board **
+**The main controller and Power board**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN1.jpg "The RCtimer 2 axis Gimbal IMU board")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN2.jpg "The RCtimer 2 axis Gimbal IMU board")
 **The IMU board is placed below the GoPro mount as shown in the photo**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN3.jpg "The IMU board")
-**Then installed on the DJI Phantom **
+
+**Then installed on the DJI Phantom**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN4.jpg "The gimbal installation on the DJI Phantom")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN5.jpg "The gimbal installation on the DJI Phantom")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN6.jpg "The gimbal installation on the DJI Phantom")
-**The compilation setup for the BruGi firmware, don't forget to select the COM port and the good board **
+**The compilation setup for the BruGi firmware, don't forget to select the COM port and the good board**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset4.jpg "The Arduino setup for the Gimbal controller")
+
 **PID setup used for the Gimbal**
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset1.jpg "The PID setup of the Gimbal")
