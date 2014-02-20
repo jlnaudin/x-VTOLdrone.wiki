@@ -10,11 +10,19 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN2.jpg "The RCtimer 2 axis Gimbal IMU board")
 **The MPU6050 IMU board is placed below the GoPro mount as shown in the photo**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN3.jpg "The IMU board")
+**To control the pitch with the DJI Phantom transmitter, an additional 4.7 KOhms potentiometer has been added on the original transmitter**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN7.jpg "The pitch control installation on the DJI Phantom transmitter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN8.jpg "The pitch control installation on the DJI Phantom transmitter")
+
+**Then the DJI NAZAM assistant has been used to setup the gimball command for the pitch**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/Phantom_JLN1.jpg "The pitch control installation on the DJI Phantom transmitter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/Phantom_JLN2.jpg "The pitch control installation on the DJI Phantom transmitter")
 
 **Then installed on the DJI Phantom**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN4.jpg "The gimbal installation on the DJI Phantom")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN5.jpg "The gimbal installation on the DJI Phantom")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN6.jpg "The gimbal installation on the DJI Phantom")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN9.jpg "The gimbal installation on the DJI Phantom")
 ***
 **The compilation setup for the BruGi firmware, don't forget to select the COM port and the good board**
 
