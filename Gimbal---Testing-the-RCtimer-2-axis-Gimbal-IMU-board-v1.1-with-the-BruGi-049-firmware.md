@@ -8,7 +8,7 @@ Material
 **The main controller and Power board**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN1.jpg "The RCtimer 2 axis Gimbal IMU board")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN2.jpg "The RCtimer 2 axis Gimbal IMU board")
-**The IMU board is placed below the GoPro mount as shown in the photo**
+**The MPU6050 IMU board is placed below the GoPro mount as shown in the photo**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN3.jpg "The IMU board")
 
 **Then installed on the DJI Phantom**
