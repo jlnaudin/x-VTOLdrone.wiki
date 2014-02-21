@@ -5,6 +5,8 @@ Material
 * 2 axis Gimbal mechanics from HobbyGaga 
 * BruGi release 049 Open Source firmware (https://github.com/jlnaudin/x-VTOLdrone/tree/master/Gimbal/_BruGi)
 
+Here a low cost Gimball brushless motor: (http://www.rctimer.com/product_1075.html)
+
 **The main controller and Power board**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN1.jpg "The RCtimer 2 axis Gimbal IMU board")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLN2.jpg "The RCtimer 2 axis Gimbal IMU board")
