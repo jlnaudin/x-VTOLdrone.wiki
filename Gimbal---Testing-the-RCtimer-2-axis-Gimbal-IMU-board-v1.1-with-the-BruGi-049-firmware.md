@@ -44,4 +44,11 @@ Here a low cost Gimball brushless motor: (http://www.rctimer.com/product_1075.ht
 https://github.com/jlnaudin/x-VTOLdrone/blob/master/Gimbal/params/blg-gimbal_Phantom_GoPro3.txt
 
 ***
+**Test flight with a GoPro 3 on a DJI Phantom**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGitest4.jpg "Test flight with a GoPro 3 on a DJI Phantom")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGitest5.jpg "Test flight with a GoPro 3 on a DJI Phantom")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGitest1.jpg "Test flight with a GoPro 3 on a DJI Phantom")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGitest2.jpg "Test flight with a GoPro 3 on a DJI Phantom")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGitest3.jpg "Test flight with a GoPro 3 on a DJI Phantom")
+***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
