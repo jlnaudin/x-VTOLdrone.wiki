@@ -53,6 +53,7 @@ https://github.com/jlnaudin/x-VTOLdrone/blob/master/Gimbal/params/blg-gimbal_Pha
 
 ***
 **The VIDEO of gimbal test flight with the BruGi 049 firmware**: 
-[![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGigimbaltest.jpg)](http://player.vimeo.com/video/86909200)
+[![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/BruGigimbaltest.jpg)](http://player.vimeo.com/video/87352432)
+
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
