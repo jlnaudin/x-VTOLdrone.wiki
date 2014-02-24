@@ -40,8 +40,15 @@ Here a low cost Gimball brushless motor: (http://www.rctimer.com/product_1075.ht
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset2.jpg "The PID setup of the Gimbal")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/BruGiGimbal_JLNset3.jpg "The PID setup of the Gimbal")
 
-* The parameters file used:
+* The parameters file used:*
 https://github.com/jlnaudin/x-VTOLdrone/blob/master/Gimbal/params/blg-gimbal_Phantom_GoPro3.txt
+
+***
+* The Gimbal controller diagram v1.1*
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/Controller.jpg "The Gimbal controller diagram v1.1")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/Gimbal/images/PowerDriver.jpg "The Gimbal power driver diagram v1.1")
+
+link to the MPU 6050 datasheet: http://invensense.com/mems/gyro/documents/PS-MPU-6000A-00v3.4.pdf
 
 ***
 **Test flight with a GoPro 3 on a DJI Phantom**
