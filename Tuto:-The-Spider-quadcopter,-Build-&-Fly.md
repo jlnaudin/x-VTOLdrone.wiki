@@ -1,4 +1,5 @@
-**The Spider quadcopter - Build and Fly tutorial**
+**The Spider quadcopter - Build and Fly tutorial - Chapter 1**
+** Building of the main frame**
 
 Material
 * RCtimer Quadcopter with APM v2.6 combo
