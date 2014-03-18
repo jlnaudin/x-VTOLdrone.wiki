@@ -4,7 +4,6 @@
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider16.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider17.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider17.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider19.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider20.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider21.jpg "The RCtimer Spider quadcopter building")
