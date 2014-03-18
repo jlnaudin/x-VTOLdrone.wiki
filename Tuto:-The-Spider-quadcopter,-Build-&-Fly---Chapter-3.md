@@ -1,4 +1,4 @@
-**The Spider quadcopter - Build and Fly tutorial - Chapter 2**
+**The Spider quadcopter - Build and Fly tutorial - Chapter 3**
 
 **Installation of the Avionics (APM v2.6 and the GPS)**
 
