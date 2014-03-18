@@ -12,4 +12,8 @@
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider32.JPG "The RCtimer Spider quadcopter is flying")
 
 ***
+**The VIDEO of gimbal flight on the Spider quadcopter with the BruGi 049 firmware**: 
+[![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/SpiderQuadGimbal01.jpg)](http://player.vimeo.com/video/89244740)
+
+***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
