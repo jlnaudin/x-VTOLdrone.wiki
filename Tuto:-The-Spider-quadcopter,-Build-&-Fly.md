@@ -12,7 +12,6 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider03.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider04.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider05.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider05.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider06.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider07.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider08.jpg "The RCtimer Spider quadcopter building")
