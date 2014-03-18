@@ -11,14 +11,6 @@
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider22.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider23.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider24.JPG "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider25.JPG "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider26.JPG "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider27.JPG "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider28.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider29.JPG "The RCtimer Spider quadcopter is flying")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider30.JPG "The RCtimer Spider quadcopter is flying")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider31.JPG "The RCtimer Spider quadcopter is flying")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider32.JPG "The RCtimer Spider quadcopter is flying")
 
 [NEXT CHAPTER of this Tutorial](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly---Chapter-4)
 
