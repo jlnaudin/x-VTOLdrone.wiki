@@ -36,7 +36,7 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider26.JPG "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider27.JPG "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider28.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider29.jpg "The RCtimer Spider quadcopter is flying")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider29.JPG "The RCtimer Spider quadcopter is flying")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider30.JPG "The RCtimer Spider quadcopter is flying")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider31.JPG "The RCtimer Spider quadcopter is flying")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider32.JPG "The RCtimer Spider quadcopter is flying")
