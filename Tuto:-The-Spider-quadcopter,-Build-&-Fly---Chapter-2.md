@@ -1,5 +1,6 @@
 **The Spider quadcopter - Build and Fly tutorial - Chapter 2**
-** Installation of ESC and the motors**
+
+**Installation of ESC and the motors**
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider09.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider10.jpg "The RCtimer Spider quadcopter building")
