@@ -2,9 +2,6 @@
 
 **Installation of ESC and the motors**
 
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider09.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider10.jpg "The RCtimer Spider quadcopter building")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider11.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider12.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider13.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider14.jpg "The RCtimer Spider quadcopter building")
