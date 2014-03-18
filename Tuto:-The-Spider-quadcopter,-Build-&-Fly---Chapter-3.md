@@ -3,6 +3,7 @@
 **Installation of the Avionics (APM v2.6 and the GPS)**
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider16.jpg "The RCtimer Spider quadcopter building")
+**The GPS (CN06 plus) and the external magnetometer (HMC5883L) are connected as shown below**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider17.jpg "The RCtimer Spider quadcopter building")
 **To use the external magnetometer and to disable the internal sensor this part need to be cut here**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider19.jpg "The RCtimer Spider quadcopter building")
