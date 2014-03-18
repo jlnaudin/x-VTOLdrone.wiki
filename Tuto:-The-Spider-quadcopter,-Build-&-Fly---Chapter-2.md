@@ -24,5 +24,7 @@
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider31.JPG "The RCtimer Spider quadcopter is flying")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider32.JPG "The RCtimer Spider quadcopter is flying")
 
+[NEXT CHAPTER of this Tutorial](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly---Chapter-3)
+
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
