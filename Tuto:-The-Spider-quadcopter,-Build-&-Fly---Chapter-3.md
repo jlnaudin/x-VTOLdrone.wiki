@@ -11,6 +11,7 @@
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider21.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider22.JPG "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider23.jpg "The RCtimer Spider quadcopter building")
+**The APM v2.6 board is fully protected from the sun light and the wind turbulences by a box made with a sheet of foam**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider24.JPG "The RCtimer Spider quadcopter building")
 
 [NEXT CHAPTER of this Tutorial](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly---Chapter-4)
