@@ -8,7 +8,7 @@ Material
 
 **The detailled photos of the construction**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider00.jpg "The RCtimer Spider quadcopter building")
-**The APM v.26 (left) and the CN06 plus GPS with the HMC5883L magnetometer (right)
+**The APM v.26 (left) and the CN06 plus GPS with the HMC5883L magnetometer (right)**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider01.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider02.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider03.jpg "The RCtimer Spider quadcopter building")
