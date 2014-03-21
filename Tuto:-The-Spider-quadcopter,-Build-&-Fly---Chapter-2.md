@@ -4,6 +4,9 @@
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider12.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider13.jpg "The RCtimer Spider quadcopter building")
+**ESC connections details:**
+* CCW: Yellow -> A, Black -> B, Red -> C
+* CW:  Red -> A, Black -> B, Yellow -> C 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider14.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider15.jpg "The RCtimer Spider quadcopter building")
 
