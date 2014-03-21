@@ -4,16 +4,17 @@
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider12.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider13.jpg "The RCtimer Spider quadcopter building")
+
 **ESC connections details:**
-* CCW: Yellow -> A, Black -> B, Red -> C
-* CW:  Red -> A, Black -> B, Yellow -> C 
+* CCW: motor Yellow -> ESC A, motor Black -> ESC B, motor Red -> ESC C
+* CW:  Red -> motor A, Black -> B, motor Yellow -> ESC C 
 **Quad X motors setup**
 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/quadX.jpg "The QuadX motors setup")
-* Motor 1. CCW: Yellow -> A, Black -> B, Red -> C
-* Motor 2. CCW: Yellow -> A, Black -> B, Red -> C
-* Motor 3. CW:  Red -> A, Black -> B, Yellow -> C
-* Motor 4. CW:  Red -> A, Black -> B, Yellow -> C 
+* Motor 1. CCW: motor Yellow -> ESC A, motor Black -> ESC B, motor Red -> ESC C
+* Motor 2. CCW: motor Yellow -> ESC A, motor Black -> ESC B, motor Red -> ESC C
+* Motor 3. CW:  Red -> motor A, Black -> B, motor Yellow -> ESC C 
+* Motor 4. CW:  Red -> motor A, Black -> B, motor Yellow -> ESC C 
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider14.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider15.jpg "The RCtimer Spider quadcopter building")
 
