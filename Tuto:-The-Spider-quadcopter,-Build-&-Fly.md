@@ -18,7 +18,7 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider07.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider08.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider09.jpg "The RCtimer Spider quadcopter building")
-**The mounting base for the GoPro camera with the anti-jello bumpbers**
+**The mounting base for the GoPro camera with the anti-jello bumpers**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider10.jpg "The RCtimer Spider quadcopter building")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider11.jpg "The RCtimer Spider quadcopter building")
 
