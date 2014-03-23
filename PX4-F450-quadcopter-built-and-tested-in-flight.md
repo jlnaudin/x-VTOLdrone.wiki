@@ -23,13 +23,15 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4IO.jpg "The PX4IO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX404.JPG "The PX4FIO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX405.JPG "The PX4IO")
+**The PX4 need to use a SerialPPM encoder**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PPMserialEncoder.jpg "The PX4IO")
 
 ***
 
 **The PX4 installation in the Quadcopter**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN03.JPG "The PX4 in the quadcopter")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN05.JPG "The PX4 in the quadcopter")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/f450px4jln04.jpg "The PX4 in the quadcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450px4jln04.jpg "The PX4 in the quadcopter")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN02.JPG "The PX4 in the quadcopter")
 
 ***
