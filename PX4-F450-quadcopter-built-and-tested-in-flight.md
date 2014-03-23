@@ -23,8 +23,8 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4IO.jpg "The PX4IO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX404.JPG "The PX4FIO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX405.JPG "The PX4IO")
-**The PX4 need to use a SerialPPM encoder**
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PPMserialEncoder.jpg "The PX4IO")
+**The PX4 need to use a Serial PPM encoder**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PPMserialEncoder.jpg "The Serial PPM encoder")
 
 ***
 
