@@ -36,10 +36,15 @@ Material
 
 ***
 
-**The Test flight*****
+**The Test flight**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN06.JPG "The PX4 in the field")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN07.JPG "The PX4 in the field")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN08.JPG "The PX4 in the field")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450px4jln09.jpg "The PX4 in the field")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN10.JPG "The PX4 in the field")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN11.JPG "The PX4 in the field")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN12.JPG "The PX4 in the field")
+
+***
 
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
