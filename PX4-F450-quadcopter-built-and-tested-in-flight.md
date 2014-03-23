@@ -29,7 +29,7 @@ Material
 **The PX4 installation in the Quadcopter**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN03.JPG "The PX4 in the quadcopter")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN05.JPG "The PX4 in the quadcopter")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN04.jpg "The PX4 in the quadcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN04.JPG "The PX4 in the quadcopter")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN02.JPG "The PX4 in the quadcopter")
 
 ***
