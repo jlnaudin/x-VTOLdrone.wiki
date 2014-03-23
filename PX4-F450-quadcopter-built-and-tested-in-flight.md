@@ -1,0 +1,27 @@
+**Test flight of a F450 quadcopter piloted by the PX4FMU**
+
+Material
+* DJI F40 flamewheel quadcopter with original motors and ESC (30A opto)
+* 1 receiver Turnigy 8C-9X (2.4 GHz) 
+* 1 PX4FMU board (v1.7.2)
+* 1 PX4IO board (v1.3.1)
+* 1 GPS Crius V2 (Ublox NEO-6M + HMC5883L magnetometer)
+* 1 PPMSum encoder (DIYdrones)
+* 1 BEC 5V
+* 1 LIP 3S 4000mAh
+* Firmware ArduCopter 3.1.2
+
+**Full detailled photos of the PX4 autopilot**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX401.jpg "The full PX4 autopilot setup")
+**The PX4FMU**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX402.jpg "The PX4FMU")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX403.jpg "The PX4FMU")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4FMU.jpg "The PX4FMU")
+**The PX4IO**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX404.jpg "The PX4FIO")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX405.jpg "The PX4IO")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4IO.jpg "The PX4IO")
+
+
+***
+[Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
