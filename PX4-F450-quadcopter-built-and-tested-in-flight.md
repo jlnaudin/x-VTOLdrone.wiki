@@ -10,7 +10,9 @@ Material
 * 1 BEC 5V
 * 1 LIP 3S 4000mAh
 * Firmware ArduCopter 3.1.2
+
 ***
+
 **Full detailled photos of the PX4 autopilot**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX401.jpg "The full PX4 autopilot setup")
 **The PX4FMU**
@@ -21,11 +23,15 @@ Material
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4IO.jpg "The PX4IO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX404.JPG "The PX4FIO")
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX405.JPG "The PX4IO")
+
 ***
+
 **The PX4 installation in the Quadcopter**
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN03.jpg "The PX4 in the qaudcopter")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN05.JPG "The PX4 in the qaudcopter")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN04.JPG "The PX4 in the qaudcopter")
-![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN02.JPG "The PX4 in the qaudcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN03.JPG "The PX4 in the quadcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN05.JPG "The PX4 in the quadcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN04.JPG "The PX4 in the quadcopter")
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/F450PX4JLN02.JPG "The PX4 in the quadcopter")
+
 ***
+
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
