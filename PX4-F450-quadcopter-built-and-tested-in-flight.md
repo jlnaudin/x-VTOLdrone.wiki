@@ -52,7 +52,7 @@ Material
 
 * The full PID parameters files can be found at:
 
-https://github.com/jlnaudin/x-VTOLdrone/master/param/F450-PX4_OK_JLN.param
+https://github.com/jlnaudin/x-VTOLdrone/blob/master/param/F450-PX4_OK_JLN.param
 
 To download the parameters file, mouse right-clic on RAW button
 
