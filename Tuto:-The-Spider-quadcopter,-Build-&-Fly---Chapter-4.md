@@ -12,6 +12,18 @@
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTspider32.JPG "The RCtimer Spider quadcopter is flying")
 
 ***
+
+**PID parameters successfully tested in flight**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/RCTSPIDERpids.jpg "The RCT-SPIDER PID")
+
+* The full PID parameters files can be found at:
+
+https://github.com/jlnaudin/x-VTOLdrone/blob/master/param/RCT_SPIDER_OK_JLN.param
+
+To download the parameters file, mouse right-clic on RAW button
+
+***
+
 **The VIDEO of gimbal flight on the Spider quadcopter with the BruGi 049 firmware**: 
 [![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/SpiderQuadGimbal01.jpg)](http://player.vimeo.com/video/89244740)
 
