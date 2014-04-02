@@ -27,5 +27,8 @@ To download the parameters file, mouse right-clic on RAW button
 **The VIDEO of gimbal flight on the Spider quadcopter with the BruGi 049 firmware**: 
 [![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/SpiderQuadGimbal01.jpg)](http://player.vimeo.com/video/89244740)
 
+**Full autonomous mission with the SPIDER quad with a GoPro3 stabilized with a gimbal**: 
+[![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/SpiderQuadAutoFlight.jpg)](http://player.vimeo.com/video/90737422)
+
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
