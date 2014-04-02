@@ -47,6 +47,11 @@ Material
 
 ***
 
+**PID parameters successfully tested in flight**
+![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4-F450pid.jpg "The PX4-F450 PID")
+
+***
+
 **VIDEO: Full autonomous mission with the PX4-F450 quadcopter**: 
 [![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4F450automission.jpg)](http://player.vimeo.com/video/90517805)
 
