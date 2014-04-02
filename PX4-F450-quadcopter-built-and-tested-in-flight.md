@@ -50,6 +50,12 @@ Material
 **PID parameters successfully tested in flight**
 ![alt text](https://raw.github.com/jlnaudin/x-VTOLdrone/master/images/F450PX4/PX4-F450pid.jpg "The PX4-F450 PID")
 
+* The full PID parameters files can be found at:
+
+https://github.com/jlnaudin/x-drone/blob/master/param/F450-PX4_OK_JLN.param
+
+To download the parameters file, mouse right-clic on RAW button
+
 ***
 
 **VIDEO: Full autonomous mission with the PX4-F450 quadcopter**: 
