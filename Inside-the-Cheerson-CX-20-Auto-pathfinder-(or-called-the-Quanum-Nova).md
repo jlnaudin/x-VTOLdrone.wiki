@@ -1,11 +1,23 @@
 **Look inside the Cheerson CX-20 or the Quanum Nova)**
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside00.JPG "Insde the CX-20 (Quanum Nova)")
+
+**There is an APM v2.52 inside, the I2C magnetometer is external**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "Insde the CX-20 (Quanum Nova)")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside01.JPG "Insde the CX-20 (Quanum Nova)")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside02.JPG "Insde the CX-20 (Quanum Nova)")
+
+**The GPS used**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside07.jpg "Insde the CX-20 (Quanum Nova)")
+
+**The APM is composed of two layers boards**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "Insde the CX-20 (Quanum Nova)")
+
+**Here this is I/O board**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside04.JPG "Insde the CX-20 (Quanum Nova)")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside05.JPG "Insde the CX-20 (Quanum Nova)")
 
