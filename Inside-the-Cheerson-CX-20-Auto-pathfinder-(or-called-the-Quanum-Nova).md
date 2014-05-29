@@ -11,7 +11,7 @@
 **The GPS used**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside07.jpg "Insde the CX-20 (Quanum Nova)")
 
-**The APM is composed of two layers boards**
+**The APM is composed of two layers boards: The CPU board (above) and the I/O board (below)**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "Insde the CX-20 (Quanum Nova)")
 
 **Here this is I/O board**
