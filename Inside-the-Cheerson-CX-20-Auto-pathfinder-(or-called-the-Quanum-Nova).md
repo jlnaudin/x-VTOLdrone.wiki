@@ -6,7 +6,7 @@
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "Insde the CX-20 (Quanum Nova)")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside01.JPG "Insde the CX-20 (Quanum Nova)")
-![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside02.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20foamisolation.jpg "Insde the CX-20 (Quanum Nova)")
 
 **The GPS used**
 
