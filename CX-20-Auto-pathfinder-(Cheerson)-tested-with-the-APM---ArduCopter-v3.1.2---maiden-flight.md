@@ -18,7 +18,7 @@ Material
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside08.jpg "The powering battery")
 
-**The full flight modes are factory installed (STABILIZE, ALTHOLD, LOITER, SUPER SIMPLE...)**
+**The flight modes are factory installed (STABILIZE, ALTHOLD, LOITER, SUPER SIMPLE...)**
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside09.jpg "The Cheerson CX-20 transmitter")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln07.jpg "The factory setup flight mode")
