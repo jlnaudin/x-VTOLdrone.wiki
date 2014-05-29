@@ -28,5 +28,7 @@
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside06.jpg "Insde the CX-20 (Quanum Nova)")
 
+[PREV CHAPTER: The test flight of theCX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/CX-20-Auto-pathfinder-(Cheerson)-tested-with-the-APM---ArduCopter-v3.1.2---maiden-flight)
+
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
