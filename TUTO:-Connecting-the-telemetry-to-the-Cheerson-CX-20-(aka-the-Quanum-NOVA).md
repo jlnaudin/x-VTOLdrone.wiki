@@ -12,6 +12,9 @@ The telemetry port is located on the I/O board of the APM (the second board at t
 **then protect the connections with hot glue**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem5.jpg "telemetry connection")
 
+**Check the functionning**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln03.jpg "telemetry connection")
+
 **The 4 pins telemetry plug is installed on the back of the fuselage**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem6.jpg "The telemetry plug")
 
