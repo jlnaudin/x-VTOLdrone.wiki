@@ -5,13 +5,13 @@
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "Insde the CX-20 (Quanum Nova)")
 **There is sheet of foam on the barometric sensor to protect it**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside02.JPG "Insde the CX-20 (Quanum Nova)")
-**There is two layers of anti-vibration foam between the APM box and the frame**
+**There is 2 layers of anti-vibration foam between the APM box and the frame**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20foamisolation.jpg "Insde the CX-20 (Quanum Nova)")
 
 **The GPS used**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside07.jpg "Insde the CX-20 (Quanum Nova)")
 
-**The APM is composed of two layers boards: The CPU board (above) and the I/O board (below)**
+**The APM is composed of 2 layers boards: The CPU (above) and the I/O board (below)**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "Insde the CX-20 (Quanum Nova)")
 
 **Here this is I/O board**
