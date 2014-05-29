@@ -10,7 +10,7 @@ Material
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln03.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "The Cheerson CX-20 test flight")
 
-**The inside APM is preloaded with the ArduCopter v3.1.2 which can be set through its USB port**
+**The APM is preloaded with the ArduCopter v3.1.2 which can be set through its USB port**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln05.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln13.JPG "The Cheerson CX-20 test flight")
