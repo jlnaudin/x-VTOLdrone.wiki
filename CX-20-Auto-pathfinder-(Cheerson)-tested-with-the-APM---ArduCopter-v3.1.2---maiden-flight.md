@@ -3,7 +3,7 @@
 
 Material
 * Cheerson CX-20 Auto-pathfinder (or Quanum Nova)with factory setup
-* GoPro 3 "Black Edition" without gimball
+* GoPro 3 "Black Edition" without gimball (not included in the main kit)
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln01.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln02.jpg "The Cheerson CX-20 test flight")
@@ -13,6 +13,9 @@ Material
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln13.JPG "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln14.JPG "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside08.jpg "The powering battery")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside09.jpg "The Cheerson CX-20 transmitter")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln07.jpg "The factory setup flight mode")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln15.JPG "The Cheerson CX-20 test flight")
 
 ***
