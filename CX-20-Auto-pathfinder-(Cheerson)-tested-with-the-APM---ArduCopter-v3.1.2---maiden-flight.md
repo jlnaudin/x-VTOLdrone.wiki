@@ -2,7 +2,7 @@
 ** maiden test flight **
 
 Material
-* Cheerson CX-20 Auto-pathfinder with factory setup
+* Cheerson CX-20 Auto-pathfinder (or Quanum Nova)with factory setup
 * GoPro 3 "Black Edition" without gimball
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln01.jpg "The Cheerson CX-20 test flight")
