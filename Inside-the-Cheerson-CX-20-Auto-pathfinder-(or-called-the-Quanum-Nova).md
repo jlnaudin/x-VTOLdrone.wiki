@@ -32,7 +32,9 @@
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem3.jpg "Insde the CX-20 (Quanum Nova)")
 
-[PREV CHAPTER: The test flight of theCX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/CX-20-Auto-pathfinder-(Cheerson)-tested-with-the-APM---ArduCopter-v3.1.2---maiden-flight)
+[NEXT CHAPTER: How to connect the telemetry to the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/TUTO:-Connecting-the-telemetry-to-the-Cheerson-CX-20-(aka-the-Quanum-NOVA))
+
+[PREV CHAPTER: The test flight of the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/CX-20-Auto-pathfinder-(Cheerson)-tested-with-the-APM---ArduCopter-v3.1.2---maiden-flight)
 
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
