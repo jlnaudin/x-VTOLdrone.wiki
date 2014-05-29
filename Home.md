@@ -9,4 +9,6 @@
 
 * [TUTORIAL: PX4 F450 quadcopter built and tested in flight](https://github.com/jlnaudin/x-VTOLdrone/wiki/PX4-F450-quadcopter-built-and-tested-in-flight)
 
+* [TEST/TUTO: The AIOP F450 quadcopter tested in flight with the ArduCopter MPNG v3.01-r4](https://github.com/jlnaudin/x-VTOLdrone/blob/master/ArduCopter%20MPNG/README.md)
+
 * [TEST/TUTO: Gimbal Testing the RCtimer 2 axis Gimbal IMU board v1.1 with the BruGi 049 firmware](https://github.com/jlnaudin/x-VTOLdrone/wiki/Gimbal---Testing-the-RCtimer-2-axis-Gimbal-IMU-board-v1.1-with-the-BruGi-049-firmware)
