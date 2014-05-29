@@ -1,7 +1,7 @@
 **The Cheerson CX-20 Auto-pathfinder (or called the Quanum Nova) tested with the APM + ArduCopter v3.1.2**
 
 Material
-* Cheerson CX-20 Auto-pathfinder (or Quanum Nova)with factory setup
+* Cheerson CX-20 Auto-pathfinder (or Quanum Nova) with factory setup
 * GoPro 3 "Black Edition" without gimball (not included in the main kit)
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln01.jpg "The Cheerson CX-20 test flight")
