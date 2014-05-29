@@ -3,9 +3,10 @@
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside00.JPG "Insde the CX-20 (Quanum Nova)")
 
 **There is an APM v2.52 inside, the I2C magnetometer is external**
-
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "Insde the CX-20 (Quanum Nova)")
+**There is sheet of foam on the barometric sensor to protect it**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside02.JPG "Insde the CX-20 (Quanum Nova)")
+**There is two layers of anti-vibration foam between the APM box and the frame**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20foamisolation.jpg "Insde the CX-20 (Quanum Nova)")
 
 **The GPS used**
