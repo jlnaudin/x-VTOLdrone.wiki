@@ -3,6 +3,8 @@
 
 * [INSIDE: The Cheerson CX-20 Auto-Pathfinder (also named the Quanum NOVA)](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
 
+* [TUTORIAL: Connecting the telemetry to the Cheerson CX-20 Auto-Pathfinder (also named the Quanum NOVA)](https://github.com/jlnaudin/x-VTOLdrone/wiki/TUTO:-Connecting-the-telemetry-to-the-Cheerson-CX-20-(aka-the-Quanum-NOVA)))
+
 * [TUTORIAL: Build and fly the RCtimer Spider quadcopter](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly)
 
 * [TUTORIAL: PX4 F450 quadcopter built and tested in flight](https://github.com/jlnaudin/x-VTOLdrone/wiki/PX4-F450-quadcopter-built-and-tested-in-flight)
