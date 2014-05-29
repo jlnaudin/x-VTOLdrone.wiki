@@ -5,14 +5,15 @@ Material
 * Cheerson CX-20 Auto-pathfinder with factory setup
 * GoPro 3 "Black Edition" without gimball
 
-Wind condition: 22 Km/h, gusting 33 Km/h
-
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln01.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln02.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln03.jpg "The Cheerson CX-20 test flight")
-![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln03.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln04.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln05.jpg "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.jpg "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln13.JPG "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln14.JPG "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.JPG "The Cheerson CX-20 test flight")
 
 ***
 
@@ -26,6 +27,10 @@ https://github.com/jlnaudin/x-VTOLdrone/blob/master/param/CX20_PID_factory.param
 To download the parameters file, mouse right-clic on RAW button
 
 ***
+
+* Maiden test flight
+ 
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln12.jpg "The Cheerson CX-20 test flight")
 
 **The VIDEO of gimbal flight on the Spider quadcopter with the BruGi 049 firmware**: 
 [![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln11.jpg)](http://player.vimeo.com/video/96607810)
