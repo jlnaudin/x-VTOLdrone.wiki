@@ -1,0 +1,15 @@
+**Look inside the Cheerson CX-20 Auto-pathfinder (or called the Quanum Nova)**
+
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside00.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside01.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside02.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside04.JPG "Insde the CX-20 (Quanum Nova)")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside05.JPG "Insde the CX-20 (Quanum Nova)")
+
+**The main CPU board (APM v2.52)**
+
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside06.jpg "Insde the CX-20 (Quanum Nova)")
+
+***
+[Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
