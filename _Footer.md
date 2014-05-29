@@ -1,2 +1,0 @@
-## Welcom to the Tuto/Info pages
-[The Cheerson CX-20 Auto-Pathfinder (also named the Quanum NOVA)](https://github.com/jlnaudin/x-VTOLdrone/wiki/CX-20-Auto-pathfinder-(Cheerson)-tested-with-the-APM---ArduCopter-v3.1.2---maiden-flight)
