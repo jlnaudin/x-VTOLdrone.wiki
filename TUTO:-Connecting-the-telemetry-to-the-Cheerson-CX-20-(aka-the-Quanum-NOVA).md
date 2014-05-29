@@ -1,6 +1,6 @@
 **Here an explanation for connecting the real time telemetry to the CX-20 or to the Quanum Nova**
 
-The telemetry port is located on the I/O board of the APM (the second board at the bottom and pluged to the main CPU board) where all the I/O plug are connected. The telemetry port is fully compatible with all the telemetry transmitter (3DR and compatible board) and also with the Bluetooth boards commonly used with the APM boards.
+The telemetry port is located on the I/O board of the APM (the second board at the bottom and pluged to the main CPU board) where all the I/O plug are connected. The telemetry port is fully compatible with all the telemetry transmitter (3DR and all the compatible boards) and also with the Bluetooth boards commonly used with the APM boards.
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "The two layers board of the APM")
 
