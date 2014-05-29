@@ -35,6 +35,6 @@ To download the parameters file, mouse right-clic on RAW button
 **The VIDEO of the maiden flight with the CX-20 and filmed from the GoPro 3**: 
 [![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln11.jpg)](http://player.vimeo.com/video/96607810)
 
-[NEXT CHAPTER of this Tutorial](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
+[NEXT CHAPTER: INSIDE the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
