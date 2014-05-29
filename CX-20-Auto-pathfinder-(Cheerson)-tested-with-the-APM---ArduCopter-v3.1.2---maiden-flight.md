@@ -12,13 +12,14 @@ Material
 **The APM is preloaded with the ArduCopter v3.1.2 which can be set through its USB port**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln05.jpg "The Cheerson CX-20 test flight")
 **The USB port is located at the bottom**
+
 **There is also PPM output for the Roll/Pitch control of the gimbal and a dual 12v outputs**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20mp03.JPG "The CX-20 USB")
 **This is a full APM board with a data logger**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20mp01.JPG "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20mp02.JPG "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.jpg "The Cheerson CX-20 test flight")
-![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside13.JPG "The Cheerson CX-20 test flight")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln13.JPG "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln14.JPG "The Cheerson CX-20 test flight")
 
 **The Lipo battery provided in the kit**
