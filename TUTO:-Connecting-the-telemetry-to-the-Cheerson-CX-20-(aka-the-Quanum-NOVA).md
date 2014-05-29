@@ -17,7 +17,7 @@ The telemetry port is located on the I/O board of the APM (the second board at t
 
 **Check the connection (at 57600 bauds) with the mission planner or the Droid Planner 2**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem7.jpg "Testing the telemetry")
-![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem10.jpg "Testing the telemetry")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem10.JPG "Testing the telemetry")
 
 **Thenn, you may enjoy to use the telemetry...**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem9.jpg "Testing the telemetry")
