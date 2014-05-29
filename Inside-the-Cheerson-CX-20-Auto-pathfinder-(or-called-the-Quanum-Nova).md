@@ -19,6 +19,9 @@
 **Here this is I/O board**
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside04.JPG "Insde the CX-20 (Quanum Nova)")
+
+**Here this is ESC for the motor**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside05.JPG "Insde the CX-20 (Quanum Nova)")
 
 **The main CPU board (APM v2.52)**
