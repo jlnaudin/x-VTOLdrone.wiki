@@ -32,7 +32,7 @@ To download the parameters file, mouse right-clic on RAW button
  
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln12.jpg "The Cheerson CX-20 test flight")
 
-**The VIDEO of gimbal flight on the Spider quadcopter with the BruGi 049 firmware**: 
+**The VIDEO of the maiden flight with the CX-20 and filmed from the GoPro 3**: 
 [![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln11.jpg)](http://player.vimeo.com/video/96607810)
 
 ***
