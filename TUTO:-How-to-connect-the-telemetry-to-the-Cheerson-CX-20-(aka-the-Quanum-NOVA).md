@@ -1,0 +1,30 @@
+**How to connect the telemetry to the Cheerson CX-20 or the Quanum Nova**
+
+**Here an explanation for connecting the real time telemetry to the CX-20 or to the Quanum Nova**
+
+The telemetry port is located on the I/O board of the APM (the second board at the bottom and pluged to the main CPU board) where all the I/O plug are connected. The telemetry port is fully compatible with all the telemetry transmitter (3DR and compatible board) and also with the Bluetooth boards commonly used with the APM boards.
+
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside03.JPG "The two layers board of the APM")
+
+**Below the pinout which shows the telemetry port I/O (back to the I/O board)**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem3.jpg "the I/O board pinout")
+
+**sold 4 cables on the telemetry ports**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem4.JPG "telemetry connection")
+**then protect the connections with hot glue**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem5.JPG "telemetry connection")
+
+**The 4 pins telemetry plug is installed on the back of the fuselage**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem6.JPG "The telemetry plug")
+
+**Check the connection (at 57600 bauds) with the mission planner or the Droid Planner 2**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem7.JPG "Testing the telemetry")
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem10.JPG "Testing the telemetry")
+
+**Thenn, you may enjoy to use the telemetry...**
+![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem9.JPG "Testing the telemetry")
+
+[PREV CHAPTER: Inside the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
+
+***
+[Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
