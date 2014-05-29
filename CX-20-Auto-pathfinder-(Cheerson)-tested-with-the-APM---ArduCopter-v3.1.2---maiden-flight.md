@@ -13,14 +13,17 @@ Material
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln08.jpg "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln13.JPG "The Cheerson CX-20 test flight")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln14.JPG "The Cheerson CX-20 test flight")
+
+**The Lipo battery provided in the kit**
+
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside08.jpg "The powering battery")
 
-**The full flight modes are factory installed (STABILIZE, ALTHOLD, LOITER, SUPER SIMPLE...)
+**The full flight modes are factory installed (STABILIZE, ALTHOLD, LOITER, SUPER SIMPLE...)**
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/cx20inside09.jpg "The Cheerson CX-20 transmitter")
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln07.jpg "The factory setup flight mode")
 
-**The flight is really stable and the GPS position is strongly locked in LOITER mode
+**The flight is really stable and the GPS position is strongly locked in LOITER mode**
 
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20jln15.JPG "The Cheerson CX-20 test flight")
 
