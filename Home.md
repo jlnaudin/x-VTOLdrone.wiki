@@ -5,9 +5,15 @@
 
 * [TUTORIAL: Connecting the telemetry to the Cheerson CX-20 Auto-Pathfinder (also named the Quanum NOVA)](https://github.com/jlnaudin/x-VTOLdrone/wiki/TUTO:-Connecting-the-telemetry-to-the-Cheerson-CX-20-(aka-the-Quanum-NOVA)))
 
+***
+
 * [TUTORIAL: Build and fly the RCtimer Spider quadcopter](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly)
 
+***
+
 * [TUTORIAL: PX4 F450 quadcopter built and tested in flight](https://github.com/jlnaudin/x-VTOLdrone/wiki/PX4-F450-quadcopter-built-and-tested-in-flight)
+
+***
 
 * [TEST/TUTO: The AIOP F450 quadcopter tested in flight with the ArduCopter MPNG v3.01-r4](https://github.com/jlnaudin/x-VTOLdrone/blob/master/ArduCopter%20MPNG/README.md)
 
