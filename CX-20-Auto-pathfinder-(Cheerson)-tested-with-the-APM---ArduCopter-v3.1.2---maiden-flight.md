@@ -54,6 +54,9 @@ To download the parameters file, mouse right-clic on RAW button
 **The Cheerson CX-20 Vs the DJI Phantom in GPS Position Hold (LOITER)**: 
 [![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20vsPhantom.jpg)](http://player.vimeo.com/video/96928699)
 
+**The Cheerson CX-20 test of the Auto-Return To Home (RTL)**: 
+[![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20rtl.jpg)](http://player.vimeo.com/video/96977592)
+
 [NEXT CHAPTER: INSIDE the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
 ***
 [Back to the x-VTOLdrone Tutorial menu](https://github.com/jlnaudin/x-VTOLdrone/wiki)
