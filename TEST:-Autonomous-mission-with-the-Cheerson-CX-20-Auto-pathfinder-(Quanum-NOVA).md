@@ -1,6 +1,4 @@
-**Full autonomous mission flight with the Cheerson CX-20 Auto-pathfinder (Quanum NOVA)**
-
-This is a test of a FULL AUTONOMOUS MISSION under flight plan (in Mode AUTO) with the Cheerson CX-20 (Quanum NOVA).
+**This is a test of a FULL AUTONOMOUS MISSION under flight plan (in Mode AUTO) with the Cheerson CX-20 (Quanum NOVA).
 
 * The ALTHOLD flight mode (factory default) of the CX-20 has been changed into the AUTO mode with the mission planner.
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/CX20autoNav02.jpg "The AUTO mode has been enabled")
