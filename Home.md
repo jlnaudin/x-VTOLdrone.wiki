@@ -5,6 +5,9 @@
 
 * [TUTORIAL: Connecting the telemetry to the Cheerson CX-20 Auto-Pathfinder (also named the Quanum NOVA)](https://github.com/jlnaudin/x-VTOLdrone/wiki/TUTO:-Connecting-the-telemetry-to-the-Cheerson-CX-20-(aka-the-Quanum-NOVA)))
 
+* [**TEST FLIGHT: Full autonomous mission with the Cheerson CX 20 Auto pathfinder (Quanum NOVA)**]
+(https://github.com/jlnaudin/x-VTOLdrone/wiki/TEST-FLIGHT:-Full-autonomous-mission-with-the-Cheerson-CX-20-Auto-pathfinder-(Quanum-NOVA))
+
 ***
 
 * [TUTORIAL: Build and fly the RCtimer Spider quadcopter](https://github.com/jlnaudin/x-VTOLdrone/wiki/Tuto:-The-Spider-quadcopter,-Build-&-Fly)
