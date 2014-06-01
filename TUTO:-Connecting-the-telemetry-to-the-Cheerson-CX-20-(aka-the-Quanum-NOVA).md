@@ -25,6 +25,8 @@ The telemetry port is located on the I/O board of the APM (the second board at t
 **Then, you may enjoy to use the telemetry...**
 ![alt text](https://raw.githubusercontent.com/jlnaudin/x-VTOLdrone/master/images/CX20/Cx20telem9.jpg "Testing the telemetry")
 
+[NEXT CHAPTER: Full autonomous mission with the Cheerson CX 20](https://github.com/jlnaudin/x-VTOLdrone/wiki/TEST-FLIGHT:-Full-autonomous-mission-with-the-Cheerson-CX-20-Auto-pathfinder-(Quanum-NOVA))
+
 [PREV CHAPTER: Inside the CX-20](https://github.com/jlnaudin/x-VTOLdrone/wiki/Inside-the-Cheerson-CX-20-Auto-pathfinder-(or-called-the-Quanum-Nova))
 
 ***
